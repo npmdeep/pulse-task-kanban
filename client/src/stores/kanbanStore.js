@@ -8,6 +8,10 @@ export const useKanbanStore = defineStore("kanban", {
     ]
   }),
   actions: {
+    addTask(columnId, title, priority = "medium") {
+      const col = this.columns.find(c => c.id === columnId);
+      if (col) col.tasks.push({ id: "t_" + Date.now(), title, priority });
+    },
     moveTask(taskId, targetColumnId) {
       let taskToMove = null;
       this.columns.forEach(col => {
