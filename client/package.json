@@ -1,8 +1,12 @@
 {
   "name": "pulse-kanban-ui",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "dependencies": {
     "vue": "^3.4.27",
     "pinia": "^2.1.7"
+  },
+  "devDependencies": {
+    "vite": "^5.2.11",
+    "@vitejs/plugin-vue": "^5.0.4"
   }
 }
