@@ -9,7 +9,7 @@ Collaborative Kanban task management workspace with optimistic UI state and live
 
 ## Key Features
 - Drag & Drop task column organization
-- Optimistic state updates via Pinia actions
+- Pinia task creation & relocation actions
 - Real-time WebSocket event broadcasting
 - Multi-column board workspace view
 
