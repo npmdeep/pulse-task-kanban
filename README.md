@@ -12,6 +12,7 @@ Collaborative Kanban task management workspace with optimistic UI state and live
 - Pinia task creation & relocation actions
 - Real-time WebSocket event broadcasting
 - Multi-column board workspace view
+- Health check REST endpoint
 
 ## Getting Started
 
