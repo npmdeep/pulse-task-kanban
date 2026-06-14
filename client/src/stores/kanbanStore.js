@@ -3,7 +3,7 @@ export const useKanbanStore = defineStore("kanban", {
   state: () => ({
     columns: [
       { id: "todo", title: "To Do", tasks: [{ id: "t1", title: "Setup WebSocket server", priority: "high" }] },
-      { id: "in-progress", title: "In Progress", tasks: [] },
+      { id: "in-progress", title: "In Progress", tasks: [{ id: "t2", title: "Design Pinia state store", priority: "medium" }] },
       { id: "done", title: "Done", tasks: [] }
     ]
   }),
